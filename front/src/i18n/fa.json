@@ -5,17 +5,41 @@
   },
   "Navbar": {
     "navigation": [
-      { "label": "صفحه اصلی", "href": "/" },
-      { "label": "دوره‌ها", "href": "/courses" },
-      { "label": "کارگاه‌ها", "href": "/workshops" },
-      { "label": "رسانه", "href": "/media" },
-      { "label": "تماس با ما", "href": "/contact" },
-      { "label": "درباره ما", "href": "/about" }
+      {
+        "label": "صفحه اصلی",
+        "href": "/"
+      },
+      {
+        "label": "دوره‌ها",
+        "href": "/courses"
+      },
+      {
+        "label": "کارگاه‌ها",
+        "href": "/workshops"
+      },
+      {
+        "label": "رسانه",
+        "href": "/media"
+      },
+      {
+        "label": "تماس با ما",
+        "href": "/contact"
+      },
+      {
+        "label": "درباره ما",
+        "href": "/about"
+      }
     ],
     "dropdownTitle": "بیشتر",
     "dropdownLinks": [
-      { "label": "درباره ما", "href": "/about" },
-      { "label": "تماس با ما", "href": "/contact" }
+      {
+        "label": "درباره ما",
+        "href": "/about"
+      },
+      {
+        "label": "تماس با ما",
+        "href": "/contact"
+      }
     ],
     "adminPanel": "پنل ادمین",
     "userPanel": "پنل کاربری",
@@ -32,16 +56,67 @@
     "aboutText": "مرکز معماری حوزه هنری انقلاب اسلامی نهادی است تخصصی که در راستای تبیین اندیشه و گفتمان سازی، آموزش و تربیت نیرو، تولید طراحی و ترویج کیفیت های هنر و معماری هویت مند و مسئله محور فعالیت می کند.",
     "quickLinksTitle": "دسترسی سریع",
     "quickLinks": [
-      { "label": "دوره‌ها", "href": "/courses" },
-      { "label": "کارگاه‌ها", "href": "/workshops" },
-      { "label": "رسانه", "href": "/media" },
-      { "label": "درباره ما", "href": "/about" }
+      {
+        "label": "دوره‌ها",
+        "href": "/courses"
+      },
+      {
+        "label": "کارگاه‌ها",
+        "href": "/workshops"
+      },
+      {
+        "label": "رسانه",
+        "href": "/media"
+      },
+      {
+        "label": "درباره ما",
+        "href": "/about"
+      }
     ],
     "contactTitle": "تماس با ما",
     "contactAddress": "خیابان فلسطین، تهران، ایران",
     "contactEmail": "ایمیل: info@irac.ir",
     "contactPhone": "تلفن: ۱۲۳۴۵۶۷۸-۰۲۱",
-    "copyright": "© {currentYear} مرکز معماری اسلامی ایراک | تمامی حقوق محفوظ است."
+    "copyright": "© {currentYear} مرکز معماری اسلامی ایراک | تمامی حقوق محفوظ است.",
+    "featuresTitle": "امکانات",
+    "featuresLinks": [
+      {
+        "label": "دوره‌های آنلاین",
+        "href": "/courses"
+      },
+      {
+        "label": "کارگاه‌ها",
+        "href": "/workshops"
+      },
+      {
+        "label": "کتابخانه دیجیتال",
+        "href": "/library"
+      },
+      {
+        "label": "انجمن",
+        "href": "/community"
+      }
+    ],
+    "resourcesTitle": "منابع",
+    "resourcesLinks": [
+      {
+        "label": "مستندات",
+        "href": "/docs"
+      },
+      {
+        "label": "مقالات پژوهشی",
+        "href": "/research"
+      },
+      {
+        "label": "گالری",
+        "href": "/gallery"
+      },
+      {
+        "label": "وبلاگ",
+        "href": "/blog"
+      }
+    ],
+    "contactHours": "ساعات کاری: یکشنبه تا پنج‌شنبه ۹:۰۰ تا ۱۷:۰۰"
   },
   "Currency": {
     "symbol": "تومان",
@@ -70,11 +145,410 @@
     "devNoteText": "این صفحه موقتی است و باید با محتوای اصلی جایگزین شود. ساختار i18n، Tailwind CSS و کامپوننت‌های موجود آماده استفاده هستند.",
     "iracIntro": "مرکز پیشرو برای مطالعه و حفاظت از میراث معماری اسلامی."
   },
+  "Login": {
+    "stepOneTitle": "کد ملی خود را وارد کنید",
+    "stepTwoTitle": "کد ارسال شده را وارد کنید"
+  },
+  "Admin": {
+    "createUser": "ایجاد کاربر جدید",
+    "editUser": "ویرایش کاربر",
+    "editUserRelations": "ویرایش رابطه‌های کاربر",
+    "backToList": "بازگشت به لیست",
+    "back": "بازگشت",
+    "edit": "ویرایش",
+    "editProfile": "ویرایش پروفایل",
+    "editMainInfo": "ویرایش اطلاعات اصلی",
+    "editRelations": "ویرایش روابط",
+    "userNotFound": "کاربر یافت نشد",
+    "updateSuccess": "با موفقیت ویرایش شد",
+    "userDashboard": "داشبورد کاربر",
+    "deleteTooltip": "حذف",
+    "editTooltip": "ویرایش",
+    "paymentsManagement": "مدیریت پرداخت‌ها",
+    "manualPayments": "پرداخت‌های دستی",
+    "createPaymentRequest": "ایجاد درخواست پرداخت",
+    "paymentsList": "لیست پرداخت‌ها",
+    "paymentDetails": "جزئیات پرداخت",
+    "approvePayment": "تأیید پرداخت",
+    "rejectPayment": "رد پرداخت",
+    "paymentApproved": "پرداخت تأیید شد",
+    "paymentRejected": "پرداخت رد شد",
+    "paymentPending": "در انتظار بررسی",
+    "paymentCancelled": "لغو شده",
+    "totalPayments": "کل پرداخت‌ها",
+    "pendingPayments": "پرداخت‌های در انتظار",
+    "approvedPayments": "پرداخت‌های تأیید شده",
+    "totalAmount": "کل مبلغ",
+    "userSelection": "انتخاب کاربر",
+    "paymentTitle": "عنوان پرداخت",
+    "paymentDescription": "توضیحات پرداخت",
+    "paymentAmount": "مبلغ پرداخت",
+    "paymentDeadline": "مهلت پرداخت",
+    "paymentInstructions": "راهنمای پرداخت",
+    "proofOfPayment": "فیش پرداخت",
+    "adminNotes": "یادداشت مدیر",
+    "rejectionReason": "دلیل رد",
+    "viewProof": "مشاهده فیش"
+  },
+  "Common": {
+    "viewAll": "مشاهده همه",
+    "backToDashboard": "← بازگشت به داشبورد",
+    "backToTop": "بازگشت به بالا",
+    "editNationalId": "ویرایش کد ملی",
+    "userProfile": "پروفایل کاربری",
+    "generalInfo": "اطلاعات کلی",
+    "searchPlaceholder": "جستجو کنید...",
+    "search": "جستجو",
+    "clear": "خالی شدن",
+    "viewDetails": "مشاهده جزئیات",
+    "cartEmpty": "سبد خرید شما خالی است",
+    "loading": "در حال بارگذاری...",
+    "noOptionsFound": "گزینه‌ای یافت نشد",
+    "selectPlaceholder": "انتخاب کنید",
+    "persian": "فارسی"
+  },
+  "FilterDescription": {
+    "title": "راهنمای فیلترها",
+    "activeFiltersTitle": "فیلترهای فعال",
+    "clearAllFilters": "پاک کردن همه",
+    "noActiveFilters": "هیچ فیلتر فعالی وجود ندارد. از بخش جستجو می‌توانید به دنبال مقالات مورد نظر خود بگردید.",
+    "availableFiltersTitle": "انواع فیلتر قابل استفاده",
+    "textSearchTitle": "جستجوی متنی",
+    "textSearchDescription": "جستجو در عنوان، خلاصه و محتوای مقالات با کلیدواژه‌های دلخواه",
+    "authorsTitle": "نویسندگان",
+    "authorsDescription": "فیلتر مقالات بر اساس نام نویسنده یا پژوهشگر",
+    "tagsKeywordsTitle": "برچسب‌ها و کلیدواژه‌ها",
+    "tagsKeywordsDescription": "یافتن مقالات مرتبط با موضوعات و دسته‌بندی‌های خاص",
+    "journalsSourcesTitle": "مجلات و منابع",
+    "journalsSourcesDescription": "جستجو بر اساس نام مجله، ژورنال یا منبع انتشار مقاله",
+    "publicationYearTitle": "سال انتشار",
+    "publicationYearDescription": "محدود کردن نتایج بر اساس بازه زمانی انتشار مقالات",
+    "articleTypeTitle": "نوع مقاله",
+    "articleTypeDescription": "فیلتر بر اساس نوع مقاله (پژوهشی، مروری، کتاب و غیره)",
+    "betterSearchTipsTitle": "نکات جستجوی بهتر",
+    "tip1": "برای جستجوی دقیق‌تر، از ترکیب چند فیلتر استفاده کنید",
+    "tip2": "در جستجوی متنی می‌توانید از عبارات دقیق استفاده کنید",
+    "tip3": "با کلیک روی نام نویسنده یا برچسب در مقالات، فیلتر مربوطه فعال می‌شود",
+    "tip4": "می‌توانید فیلترها را به صورت تکی حذف کنید یا همه را یکجا پاک کنید"
+  },
+  "Pagination": {
+    "previous": "قبلی",
+    "next": "بعدی",
+    "previousPage": "صفحه قبلی",
+    "nextPage": "صفحه بعدی",
+    "page": "صفحه"
+  },
   "NotFound": {
     "title": "صفحه یافت نشد",
     "description": "متأسفانه صفحه‌ای که به دنبال آن هستید پیدا نشد. ممکن است منتقل شده، حذف شده یا آدرس اشتباه وارد کرده باشید.",
     "backHome": "بازگشت به خانه",
     "or": "یا",
     "goBack": "بازگشت"
-  }
+  },
+  "landingHero": {
+    "types": {
+      "workshop": "کارگاه",
+      "course": "دوره"
+    },
+    "cta": {
+      "reserveNow": "رزرو فوری",
+      "enrollNow": "ثبت‌نام کنید",
+      "learnMore": "اطلاعات بیشتر"
+    },
+    "stats": {
+      "reviews": "نظر",
+      "students": "دانشجو"
+    },
+    "trust": {
+      "certificateIncluded": "گواهی معتبر",
+      "moneyBackGuarantee": "ضمانت بازگشت وجه",
+      "lifetimeSupport": "پشتیبانی مادام‌العمر"
+    },
+    "instructor": {
+      "yourInstructor": "مدرس شما"
+    }
+  },
+  "instructorProfile": {
+    "yearsExperience": "سال تجربه",
+    "reviews": "نظر",
+    "students": "دانشجو",
+    "courses": "دوره",
+    "about": "درباره",
+    "specializations": "تخصص‌ها",
+    "credentials": "مدارک",
+    "languages": "زبان‌ها",
+    "connect": "ارتباط",
+    "website": "وب‌سایت",
+    "email": "ایمیل",
+    "achievements": "دستاورد‌ها",
+    "showMore": "مشاهده بیشتر",
+    "showLess": "مشاهده کمتر"
+  },
+  "testimonials": {
+    "defaultTitle": "نظرات دانشجویان",
+    "goToSlide": "رفتن به اسلاید",
+    "previousTestimonial": "نظر قبلی",
+    "nextTestimonial": "نظر بعدی",
+    "pause": "توقف",
+    "play": "پخش",
+    "viewAllReviews": "مشاهده همه نظرات"
+  },
+  "curriculum": {
+    "defaultTitle": "برنامه درسی",
+    "learningObjectives": "اهداف یادگیری",
+    "lessons": "درس",
+    "resources": "منابع",
+    "freePreview": "پیش‌نمایش رایگان",
+    "totalLessons": "مجموع درس‌ها",
+    "totalDuration": "مدت زمان کل",
+    "totalModules": "مجموع ماژول‌ها",
+    "module": "ماژول"
+  },
+  "faq": {
+    "title": "سؤالات متداول",
+    "subtitle": "پاسخ پرسش‌های رایج شما"
+  },
+  "cta": {
+    "defaultTitle": "همین حالا شروع کنید"
+  },
+  "workshopLanding": {
+    "meta": {
+      "title": "کارگاه | ایراک"
+    },
+    "reserveSpot": "رزرو جای من",
+    "learnMore": "اطلاعات بیشتر",
+    "overview": {
+      "title": "درباره کارگاه"
+    },
+    "whatYoullLearn": "آنچه یاد خواهید گرفت",
+    "materialsIncluded": "مواد و ابزار همراه",
+    "workshopDetails": "جزئیات کارگاه",
+    "duration": "مدت زمان",
+    "level": "سطح",
+    "language": "زبان",
+    "location": "مکان",
+    "capacity": "ظرفیت",
+    "enrolled": "ثبت‌نام شده",
+    "people": "نفر",
+    "students": "دانشجو",
+    "prerequisites": "پیش‌نیازها",
+    "levels": {
+      "beginner": "مقدماتی",
+      "intermediate": "متوسط",
+      "advanced": "پیشرفته"
+    },
+    "guarantee": {
+      "title": "ضمانت کیفیت"
+    },
+    "curriculum": {
+      "title": "برنامه کارگاه",
+      "subtitle": "ساختار کامل و جزئیات جلسات کارگاه"
+    },
+    "testimonials": {
+      "title": "نظرات شرکت‌کنندگان",
+      "subtitle": "تجربه واقعی دانشجویان ما"
+    }
+  },
+  "Cart": {
+    "title": "سبد خرید",
+    "emptyCart": "سبد خرید شما خالی است",
+    "emptyCartDescription": "برای شروع خرید، محصولات یا دوره‌های مورد نظر خود را اضافه کنید",
+    "continueShopping": "ادامه خرید",
+    "checkout": "تسویه حساب",
+    "items": "اقلام",
+    "item": "قلم",
+    "quantity": "تعداد",
+    "price": "قیمت",
+    "total": "مجموع",
+    "subtotal": "جمع جزء",
+    "discount": "تخفیف",
+    "tax": "مالیات",
+    "taxRate": "نرخ مالیات (۹٪)",
+    "finalTotal": "مبلغ نهایی",
+    "remove": "حذف",
+    "update": "به‌روزرسانی",
+    "clear": "خالی کردن سبد",
+    "addToCart": "افزودن به سبد",
+    "removeFromCart": "حذف از سبد",
+    "updateQuantity": "تغییر تعداد",
+    "cartUpdated": "سبد خرید به‌روزرسانی شد",
+    "itemAdded": "محصول به سبد اضافه شد",
+    "itemRemoved": "محصول از سبد حذف شد",
+    "confirmClear": "آیا از خالی کردن سبد خرید اطمینان دارید؟",
+    "clearConfirmation": "این عمل غیرقابل بازگشت است",
+    "yes": "بله",
+    "no": "خیر",
+    "currency": "تومان",
+    "freeShipping": "ارسال رایگان",
+    "shippingCost": "هزینه ارسال",
+    "estimatedShipping": "ارسال تقریبی",
+    "viewCart": "مشاهده سبد",
+    "cartSummary": "خلاصه سبد خرید"
+  },
+  "Coupon": {
+    "title": "کد تخفیف",
+    "enterCode": "کد تخفیف خود را وارد کنید",
+    "placeholder": "کد تخفیف",
+    "apply": "اعمال",
+    "remove": "حذف",
+    "applied": "اعمال شده",
+    "valid": "معتبر",
+    "invalid": "نامعتبر",
+    "success": "کد تخفیف با موفقیت اعمال شد",
+    "removed": "کد تخفیف حذف شد",
+    "alreadyApplied": "این کد تخفیف قبلاً اعمال شده است",
+    "errors": {
+      "notFound": "کد تخفیف وارد شده معتبر نیست",
+      "inactive": "کد تخفیف غیرفعال است",
+      "notYetValid": "کد تخفیف هنوز فعال نشده است",
+      "expired": "کد تخفیف منقضی شده است",
+      "insufficientAmount": "حداقل مبلغ سفارش برای استفاده از این کد تخفیف کافی نیست",
+      "usageLimitExceeded": "ظرفیت استفاده از این کد تخفیف به پایان رسیده است",
+      "userLimitExceeded": "شما قبلاً از این کد تخفیف استفاده کرده‌اید",
+      "notFirstTime": "این کد تخفیف فقط برای کاربران جدید معتبر است",
+      "userExcluded": "شما مجاز به استفاده از این کد تخفیف نیستید",
+      "notApplicable": "این کد تخفیف برای اقلام موجود در سبد خرید شما قابل استفاده نیست",
+      "validationError": "خطا در اعتبارسنجی کد تخفیف",
+      "networkError": "خطا در اتصال به شبکه"
+    },
+    "types": {
+      "percentage": "درصد تخفیف",
+      "fixedAmount": "مبلغ ثابت",
+      "firstTime": "کاربر جدید",
+      "courseSpecific": "دوره خاص",
+      "categorySpecific": "دسته‌بندی خاص"
+    },
+    "info": {
+      "discountAmount": "مبلغ تخفیف",
+      "minimumOrder": "حداقل مبلغ سفارش",
+      "validUntil": "معتبر تا",
+      "usageLimit": "محدودیت استفاده",
+      "description": "توضیحات"
+    },
+    "availableCoupons": "کدهای تخفیف در دسترس",
+    "noCouponsAvailable": "در حال حاضر کد تخفیفی در دسترس نیست",
+    "viewAvailable": "مشاهده کدهای موجود",
+    "hideAvailable": "پنهان کردن کدها",
+    "selectCoupon": "انتخاب این کد",
+    "copyCode": "کپی کد",
+    "codeCopied": "کد کپی شد"
+  },
+  "Checkout": {
+    "title": "تسویه حساب",
+    "step1": "بررسی سبد خرید",
+    "step2": "اطلاعات پرداخت",
+    "step3": "تأیید سفارش",
+    "orderSummary": "خلاصه سفارش",
+    "billingInformation": "اطلاعات صورتحساب",
+    "paymentMethod": "روش پرداخت",
+    "paymentMethods": {
+      "zarinpal": "درگاه زرین‌پال",
+      "mellat": "بانک ملت",
+      "saman": "بانک سامان",
+      "wallet": "کیف پول"
+    },
+    "customerInfo": {
+      "name": "نام و نام خانوادگی",
+      "email": "ایمیل",
+      "phone": "شماره تماس",
+      "address": "آدرس",
+      "city": "شهر",
+      "postalCode": "کد پستی"
+    },
+    "validation": {
+      "nameRequired": "نام الزامی است",
+      "emailRequired": "ایمیل الزامی است",
+      "emailInvalid": "فرمت ایمیل صحیح نیست",
+      "phoneRequired": "شماره تماس الزامی است",
+      "phoneInvalid": "شماره تماس صحیح نیست",
+      "addressRequired": "آدرس الزامی است"
+    },
+    "placeOrder": "ثبت سفارش",
+    "processing": "در حال پردازش...",
+    "orderPlaced": "سفارش با موفقیت ثبت شد",
+    "redirectingToPayment": "در حال انتقال به درگاه پرداخت...",
+    "orderNumber": "شماره سفارش",
+    "estimatedDelivery": "تخمین زمان تحویل",
+    "thankYou": "از خرید شما متشکریم",
+    "backToStore": "بازگشت به فروشگاه",
+    "viewOrder": "مشاهده سفارش",
+    "terms": "با ثبت سفارش، قوانین و مقررات را می‌پذیرم",
+    "privacy": "حریم خصوصی",
+    "termsOfService": "قوانین و مقررات"
+  },
+  "Invoice": {
+    "title": "فاکتور",
+    "invoiceNumber": "شماره فاکتور",
+    "invoiceDate": "تاریخ فاکتور",
+    "dueDate": "سررسید",
+    "orderNumber": "شماره سفارش",
+    "customerInfo": "اطلاعات مشتری",
+    "itemsTable": {
+      "description": "شرح",
+      "quantity": "تعداد",
+      "unitPrice": "قیمت واحد",
+      "total": "جمع"
+    },
+    "summary": {
+      "subtotal": "جمع جزء",
+      "discount": "تخفیف",
+      "tax": "مالیات بر ارزش افزوده (۹٪)",
+      "total": "جمع کل"
+    },
+    "notes": "یادداشت‌ها",
+    "footer": "از خرید شما متشکریم",
+    "download": "دانلود فاکتور",
+    "print": "چاپ فاکتور",
+    "send": "ارسال فاکتور",
+    "sent": "فاکتور ارسال شد",
+    "paidStamp": "پرداخت شده",
+    "draftStamp": "پیش‌نویس",
+    "cancelledStamp": "لغو شده"
+  },
+  "Payment": {
+    "title": "پرداخت",
+    "amount": "مبلغ",
+    "payNow": "پرداخت کنید",
+    "payWith": "پرداخت با",
+    "paymentMethods": "روش‌های پرداخت",
+    "selectPaymentMethod": "روش پرداخت را انتخاب کنید",
+    "cardNumber": "شماره کارت",
+    "expiryDate": "تاریخ انقضا",
+    "cvv": "کد CVV",
+    "cardHolderName": "نام صاحب کارت",
+    "processing": "در حال پردازش پرداخت...",
+    "success": "پرداخت موفق",
+    "failed": "پرداخت ناموفق",
+    "cancelled": "پرداخت لغو شد",
+    "pending": "پرداخت در انتظار",
+    "successMessage": "پرداخت شما با موفقیت انجام شد",
+    "failedMessage": "پرداخت ناموفق بود. لطفاً مجدداً تلاش کنید",
+    "cancelledMessage": "پرداخت توسط کاربر لغو شد",
+    "refNumber": "شماره مرجع",
+    "transactionId": "شناسه تراکنش",
+    "paymentDate": "تاریخ پرداخت",
+    "gateway": "درگاه پرداخت",
+    "receipt": "رسید پرداخت",
+    "downloadReceipt": "دانلود رسید",
+    "backToOrder": "بازگشت به سفارش",
+    "tryAgain": "تلاش مجدد",
+    "contactSupport": "تماس با پشتیبانی",
+    "walletBalance": "موجودی کیف پول",
+    "insufficientBalance": "موجودی کافی نیست",
+    "chargeWallet": "شارژ کیف پول"
+  },
+  "finalCta": {
+    "title": "جای خود را امروز رزرو کنید",
+    "subtitle": "فرصت طلایی برای ارتقای مهارت‌هایتان",
+    "description": "با شرکت در این کارگاه، گام مهمی در مسیر یادگیری و توسعه حرفه‌ای خود بردارید."
+  },
+  "reserveSpotNow": "همین حالا رزرو کن",
+  "urgency": {
+    "limitedSpots": "تعداد جاهای محدود باقی مانده!"
+  },
+  "securePayment": "پرداخت امن",
+  "socialProof": {
+    "joinedStudents": "نفر تا کنون ثبت‌نام کرده‌اند"
+  },
+  "reserve": "رزرو"
 }

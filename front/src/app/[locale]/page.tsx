@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import ContentCard from "@/components/organisms/ContentCard";
 import { useRef, use } from "react";
 
@@ -247,21 +248,24 @@ export default function HomePage({
   };
 
   return (
-    <div className="bg-[#F5F7FA]" dir={locale === "fa" ? "rtl" : "ltr"}>
+    <div
+      className="bg-background-primary"
+      dir={locale === "fa" ? "rtl" : "ltr"}
+    >
       {/* Hero Section */}
       <section
-        className="bg-[#168c95] relative overflow-hidden min-h-[300px] md:min-h-[400px] max-w-7xl mx-8 xl:mx-auto rounded-[25px] md:rounded-[110px] flex items-center justify-center px-6"
+        className="bg-primary relative overflow-hidden min-h-[300px] md:min-h-[400px] max-w-7xl mx-8 xl:mx-auto rounded-[25px] md:rounded-[110px] flex items-center justify-center px-6"
         dir="rtl"
       >
         <div className="flex flex-col md:flex-row items-center justify-center gap-12 max-w-5xl">
           {/* Text and Search */}
           <div className="text-center md:text-right">
-            {/* IRAC Intro Text */}
-            <p className="text-white text-xl font-bold mb-6">
+            {/* Main Heading */}
+            <h1 className="text-background text-2xl md:text-3xl font-bold mb-6">
               {locale === "fa"
                 ? "مرکز پیشرو برای مطالعه و حفاظت از میراث معماری اسلامی."
                 : "The premier center for the study and preservation of Islamic architectural heritage."}
-            </p>
+            </h1>
 
             {/* Search Bar */}
             <div className="relative">
@@ -272,11 +276,11 @@ export default function HomePage({
                     ? "جستجوی دوره‌ها، مقالات و محصولات"
                     : "Search courses, articles and products"
                 }
-                className="search-input w-full px-8 py-4 pr-16 bg-white rounded-2xl text-gray-800 placeholder-gray-500 border-none shadow-lg text-right text-lg"
+                className="search-input w-full px-8 py-4 pr-16 bg-background rounded-2xl text-text placeholder-text-light border-none shadow-lg text-right text-lg"
               />
               <div className="absolute right-4 top-1/2 transform -translate-y-1/2">
                 <svg
-                  className="w-7 h-7 text-gray-400"
+                  className="w-7 h-7 text-text-lighter"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -294,9 +298,11 @@ export default function HomePage({
 
           {/* Architectural Photo - Hidden under 1024px */}
           <div className="hidden lg:flex">
-            <img
+            <Image
               src="/images/Layer-337.png"
               alt="Islamic Architecture"
+              width={800}
+              height={240}
               className="w-full h-60 object-cover rounded-2xl shadow-lg"
             />
           </div>
@@ -304,19 +310,19 @@ export default function HomePage({
       </section>
 
       {/* Featured Courses Carousel Section */}
-      <section className="py-16 bg-[whitesmoke]">
+      <section className="py-16 bg-background-primary">
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex justify-between items-center mb-12">
-            <h2 className="text-3xl font-bold text-gray-800">
+            <h2 className="text-3xl font-bold text-text-primary">
               {locale === "fa" ? "دوره‌های ویژه" : "Featured Courses"}
             </h2>
             <div className="flex items-center gap-4">
               <div
-                className={` flex ${locale === "fa" ? "flex-row-reverse" : "flex-row"} gap-1 bg-gray-100 rounded-full p-1`}
+                className={` flex ${locale === "fa" ? "flex-row-reverse" : "flex-row"} gap-1 bg-background-darkest rounded-full p-1`}
               >
                 <button
                   onClick={() => handleScroll(coursesCarouselRef, "left")}
-                  className="p-2 rounded-full hover:bg-white transition-colors"
+                  className="p-2 rounded-full hover:bg-background transition-colors"
                   aria-label="Previous"
                 >
                   <svg
@@ -335,7 +341,7 @@ export default function HomePage({
                 </button>
                 <button
                   onClick={() => handleScroll(coursesCarouselRef, "right")}
-                  className="p-2 rounded-full hover:bg-white transition-colors"
+                  className="p-2 rounded-full hover:bg-background transition-colors"
                   aria-label="Next"
                 >
                   <svg
@@ -355,7 +361,7 @@ export default function HomePage({
               </div>
               <Link
                 href={`/${locale}/courses`}
-                className="bg-[#168c95] text-white px-6 py-2 rounded-lg hover:bg-[#0f7882] transition-colors font-medium"
+                className="bg-primary text-background px-6 py-2 rounded-lg hover:bg-primary-dark transition-colors font-medium"
               >
                 {locale === "fa" ? "مشاهده همه" : "View All"}
               </Link>
@@ -390,19 +396,19 @@ export default function HomePage({
       </section>
 
       {/* Latest Articles Carousel Section */}
-      <section className="py-16 bg-[#168c95]">
+      <section className="py-16 bg-primary">
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex justify-between items-center mb-12">
-            <h2 className="text-3xl font-bold text-[whitesmoke]">
+            <h2 className="text-3xl font-bold text-background">
               {locale === "fa" ? "آخرین مقالات" : "Latest Articles"}
             </h2>
             <div className="flex items-center gap-4">
               <div
-                className={` flex ${locale === "fa" ? "flex-row-reverse" : "flex-row"} gap-1 bg-gray-100 rounded-full p-1`}
+                className={` flex ${locale === "fa" ? "flex-row-reverse" : "flex-row"} gap-1 bg-background rounded-full p-1`}
               >
                 <button
                   onClick={() => handleScroll(articlesCarouselRef, "left")}
-                  className="p-2 rounded-full hover:bg-white transition-colors"
+                  className="p-2 rounded-full hover:bg-background-darkest transition-colors"
                   aria-label="Previous"
                 >
                   <svg
@@ -421,7 +427,7 @@ export default function HomePage({
                 </button>
                 <button
                   onClick={() => handleScroll(articlesCarouselRef, "right")}
-                  className="p-2 rounded-full hover:bg-white transition-colors"
+                  className="p-2 rounded-full hover:bg-background-darkest transition-colors"
                   aria-label="Next"
                 >
                   <svg
@@ -441,7 +447,7 @@ export default function HomePage({
               </div>
               <Link
                 href={`/${locale}/articles`}
-                className="bg-[whitesmoke] text-[#168c95] px-6 py-2 rounded-lg hover:bg-white transition-colors font-medium"
+                className="px-6 py-2 bg-background text-primary rounded-lg hover:bg-background-secondary transition-colors font-medium"
               >
                 {locale === "fa" ? "مشاهده همه" : "View All"}
               </Link>
@@ -475,19 +481,19 @@ export default function HomePage({
       </section>
 
       {/* Latest Products Carousel Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-background">
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex justify-between items-center mb-12">
-            <h2 className="text-3xl font-bold text-gray-800">
+            <h2 className="text-3xl font-bold text-text-primary">
               {locale === "fa" ? "آخرین محصولات" : "Latest Products"}
             </h2>
             <div className="flex items-center gap-4">
               <div
-                className={` flex ${locale === "fa" ? "flex-row-reverse" : "flex-row"} gap-1 bg-gray-100 rounded-full p-1`}
+                className={` flex ${locale === "fa" ? "flex-row-reverse" : "flex-row"} gap-1 bg-background-secondary rounded-full p-1`}
               >
                 <button
                   onClick={() => handleScroll(productsCarouselRef, "left")}
-                  className="p-2 rounded-full hover:bg-white transition-colors"
+                  className="p-2 rounded-full hover:bg-background transition-colors"
                   aria-label="Previous"
                 >
                   <svg
@@ -506,7 +512,7 @@ export default function HomePage({
                 </button>
                 <button
                   onClick={() => handleScroll(productsCarouselRef, "right")}
-                  className="p-2 rounded-full hover:bg-white transition-colors"
+                  className="p-2 rounded-full hover:bg-background transition-colors"
                   aria-label="Next"
                 >
                   <svg
@@ -526,7 +532,7 @@ export default function HomePage({
               </div>
               <Link
                 href={`/${locale}/shop`}
-                className="bg-[#168c95] text-white px-6 py-2 rounded-lg hover:bg-[#0f7882] transition-colors font-medium"
+                className="bg-primary text-background px-6 py-2 rounded-lg hover:bg-primary-dark transition-colors font-medium"
               >
                 {locale === "fa" ? "مشاهده همه" : "View All"}
               </Link>

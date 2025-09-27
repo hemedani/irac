@@ -5,17 +5,41 @@
   },
   "Navbar": {
     "navigation": [
-      { "label": "Home", "href": "/" },
-      { "label": "Courses", "href": "/courses" },
-      { "label": "Workshops", "href": "/workshops" },
-      { "label": "Media", "href": "/media" },
-      { "label": "About Us", "href": "/about" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Courses",
+        "href": "/courses"
+      },
+      {
+        "label": "Workshops",
+        "href": "/workshops"
+      },
+      {
+        "label": "Media",
+        "href": "/media"
+      },
+      {
+        "label": "About Us",
+        "href": "/about"
+      }
     ],
     "dropdownTitle": "More",
     "dropdownLinks": [
-      { "label": "FAQ", "href": "/faq" },
-      { "label": "About Us", "href": "/about" },
-      { "label": "Contact Us", "href": "/contact" }
+      {
+        "label": "FAQ",
+        "href": "/faq"
+      },
+      {
+        "label": "About Us",
+        "href": "/about"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      }
     ],
     "adminPanel": "Admin Panel",
     "userPanel": "User Panel",
@@ -32,16 +56,67 @@
     "aboutText": "IRAC is a pioneering institution dedicated to the study, preservation, and advancement of Islamic architecture. We provide courses, workshops, and resources for students and professionals worldwide.",
     "quickLinksTitle": "Quick Links",
     "quickLinks": [
-      { "label": "Courses", "href": "/courses" },
-      { "label": "Workshops", "href": "/workshops" },
-      { "label": "Media", "href": "/media" },
-      { "label": "About Us", "href": "/about" }
+      {
+        "label": "Courses",
+        "href": "/courses"
+      },
+      {
+        "label": "Workshops",
+        "href": "/workshops"
+      },
+      {
+        "label": "Media",
+        "href": "/media"
+      },
+      {
+        "label": "About Us",
+        "href": "/about"
+      }
     ],
     "contactTitle": "Contact Us",
     "contactAddress": "Palestine St., Tehran, Iran",
     "contactEmail": "Email: info@irac.ir",
     "contactPhone": "Phone: +98-21-12345678",
-    "copyright": "© {currentYear} Islamic Architecture Center IRAC | All rights reserved."
+    "copyright": "© {currentYear} Islamic Architecture Center IRAC | All rights reserved.",
+    "featuresTitle": "Features",
+    "featuresLinks": [
+      {
+        "label": "Online Courses",
+        "href": "/courses"
+      },
+      {
+        "label": "Workshops",
+        "href": "/workshops"
+      },
+      {
+        "label": "Digital Library",
+        "href": "/library"
+      },
+      {
+        "label": "Community",
+        "href": "/community"
+      }
+    ],
+    "resourcesTitle": "Resources",
+    "resourcesLinks": [
+      {
+        "label": "Documentation",
+        "href": "/docs"
+      },
+      {
+        "label": "Research Papers",
+        "href": "/research"
+      },
+      {
+        "label": "Gallery",
+        "href": "/gallery"
+      },
+      {
+        "label": "Blog",
+        "href": "/blog"
+      }
+    ],
+    "contactHours": "Hours: Sun-Thu 9:00 AM - 5:00 PM"
   },
   "Currency": {
     "symbol": "$",
@@ -70,11 +145,491 @@
     "devNoteText": "This is a temporary page and should be replaced with the main content. The i18n structure, Tailwind CSS, and existing components are ready for use.",
     "iracIntro": "The premier center for the study and preservation of Islamic architectural heritage."
   },
+  "Login": {
+    "stepOneTitle": "Enter your national ID",
+    "stepTwoTitle": "Enter the sent code"
+  },
+  "Admin": {
+    "createUser": "Create New User",
+    "editUser": "Edit User",
+    "editUserRelations": "Edit User Relations",
+    "backToList": "Back to List",
+    "back": "Back",
+    "edit": "Edit",
+    "editProfile": "Edit Profile",
+    "editMainInfo": "Edit Main Information",
+    "editRelations": "Edit Relations",
+    "userNotFound": "User not found",
+    "updateSuccess": "Updated successfully",
+    "userDashboard": "User Dashboard",
+    "deleteTooltip": "Delete",
+    "editTooltip": "Edit",
+    "paymentsManagement": "Payments Management",
+    "manualPayments": "Manual Payments",
+    "createPaymentRequest": "Create Payment Request",
+    "paymentsList": "Payments List",
+    "paymentDetails": "Payment Details",
+    "approvePayment": "Approve Payment",
+    "rejectPayment": "Reject Payment",
+    "paymentApproved": "Payment Approved",
+    "paymentRejected": "Payment Rejected",
+    "paymentPending": "Pending Review",
+    "paymentCancelled": "Cancelled",
+    "totalPayments": "Total Payments",
+    "pendingPayments": "Pending Payments",
+    "approvedPayments": "Approved Payments",
+    "totalAmount": "Total Amount",
+    "userSelection": "User Selection",
+    "paymentTitle": "Payment Title",
+    "paymentDescription": "Payment Description",
+    "paymentAmount": "Payment Amount",
+    "paymentDeadline": "Payment Deadline",
+    "paymentInstructions": "Payment Instructions",
+    "proofOfPayment": "Proof of Payment",
+    "adminNotes": "Admin Notes",
+    "rejectionReason": "Rejection Reason",
+    "viewProof": "View Proof"
+  },
+  "Common": {
+    "viewAll": "View All",
+    "backToDashboard": "← Back to Dashboard",
+    "backToTop": "Back to top",
+    "editNationalId": "Edit National ID",
+    "userProfile": "User Profile",
+    "generalInfo": "General Information",
+    "searchPlaceholder": "Search...",
+    "search": "Search",
+    "clear": "Clear",
+    "viewDetails": "View Details",
+    "cartEmpty": "Your cart is empty",
+    "loading": "Loading...",
+    "noOptionsFound": "No options found",
+    "selectPlaceholder": "Select",
+    "persian": "Persian"
+  },
+  "FilterDescription": {
+    "title": "Filter Guide",
+    "activeFiltersTitle": "Active Filters",
+    "clearAllFilters": "Clear All",
+    "noActiveFilters": "No active filters. You can search for articles from the search section.",
+    "availableFiltersTitle": "Available Filter Types",
+    "textSearchTitle": "Text Search",
+    "textSearchDescription": "Search in article titles, abstracts, and content with desired keywords",
+    "authorsTitle": "Authors",
+    "authorsDescription": "Filter articles based on author or researcher name",
+    "tagsKeywordsTitle": "Tags & Keywords",
+    "tagsKeywordsDescription": "Find articles related to specific topics and categories",
+    "journalsSourcesTitle": "Journals & Sources",
+    "journalsSourcesDescription": "Search based on journal, publication, or source name",
+    "publicationYearTitle": "Publication Year",
+    "publicationYearDescription": "Limit results based on publication date range",
+    "articleTypeTitle": "Article Type",
+    "articleTypeDescription": "Filter based on article type (research, review, book, etc.)",
+    "betterSearchTipsTitle": "Better Search Tips",
+    "tip1": "For more precise search, use combination of multiple filters",
+    "tip2": "In text search, you can use exact phrases",
+    "tip3": "Click on author names or tags in articles to activate related filters",
+    "tip4": "You can remove filters individually or clear all at once"
+  },
+  "Pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "previousPage": "Previous Page",
+    "nextPage": "Next Page",
+    "page": "Page"
+  },
   "NotFound": {
     "title": "Page Not Found",
     "description": "Sorry, we couldn't find the page you're looking for. It may have been moved, deleted, or you entered the wrong URL.",
     "backHome": "Back to Home",
     "or": "or",
     "goBack": "go back"
-  }
+  },
+  "landingHero": {
+    "types": {
+      "workshop": "Workshop",
+      "course": "Course"
+    },
+    "cta": {
+      "reserveNow": "Reserve Now",
+      "enrollNow": "Enroll Now",
+      "learnMore": "Learn More"
+    },
+    "stats": {
+      "reviews": "Reviews",
+      "students": "Students"
+    },
+    "trust": {
+      "certificateIncluded": "Certificate Included",
+      "moneyBackGuarantee": "Money Back Guarantee",
+      "lifetimeSupport": "Lifetime Support"
+    },
+    "instructor": {
+      "yourInstructor": "Your Instructor"
+    }
+  },
+  "instructorProfile": {
+    "yearsExperience": "Years Experience",
+    "reviews": "Reviews",
+    "students": "Students",
+    "courses": "Courses",
+    "about": "About",
+    "specializations": "Specializations",
+    "credentials": "Credentials",
+    "languages": "Languages",
+    "connect": "Connect",
+    "website": "Website",
+    "email": "Email",
+    "achievements": "Achievements",
+    "showMore": "Show More",
+    "showLess": "Show Less"
+  },
+  "testimonials": {
+    "defaultTitle": "Student Reviews",
+    "goToSlide": "Go to slide",
+    "previousTestimonial": "Previous testimonial",
+    "nextTestimonial": "Next testimonial",
+    "pause": "Pause",
+    "play": "Play",
+    "viewAllReviews": "View All Reviews"
+  },
+  "curriculum": {
+    "defaultTitle": "Curriculum",
+    "learningObjectives": "Learning Objectives",
+    "lessons": "Lessons",
+    "resources": "Resources",
+    "freePreview": "Free Preview",
+    "totalLessons": "Total Lessons",
+    "totalDuration": "Total Duration",
+    "totalModules": "Total Modules",
+    "module": "Module"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers to your common questions"
+  },
+  "cta": {
+    "defaultTitle": "Get Started Now"
+  },
+  "workshopLanding": {
+    "meta": {
+      "title": "Workshop | IRAC"
+    },
+    "reserveSpot": "Reserve My Spot",
+    "learnMore": "Learn More",
+    "overview": {
+      "title": "About the Workshop"
+    },
+    "whatYoullLearn": "What You'll Learn",
+    "materialsIncluded": "Materials & Tools Included",
+    "workshopDetails": "Workshop Details",
+    "duration": "Duration",
+    "level": "Level",
+    "language": "Language",
+    "location": "Location",
+    "capacity": "Capacity",
+    "enrolled": "Enrolled",
+    "people": "people",
+    "students": "students",
+    "prerequisites": "Prerequisites",
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "guarantee": {
+      "title": "Quality Guarantee"
+    },
+    "curriculum": {
+      "title": "Workshop Program",
+      "subtitle": "Complete structure and details of workshop sessions"
+    },
+    "testimonials": {
+      "title": "Participant Reviews",
+      "subtitle": "Real experiences from our students"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Answers to your common questions"
+    },
+    "finalCta": {
+      "title": "Reserve Your Spot Today",
+      "subtitle": "A golden opportunity to enhance your skills",
+      "description": "By participating in this workshop, take an important step in your learning and professional development journey."
+    },
+    "reserveSpotNow": "Reserve Now",
+    "urgency": {
+      "limitedSpots": "Limited spots remaining!"
+    },
+    "securePayment": "Secure Payment",
+    "socialProof": {
+      "joinedStudents": "people have already enrolled"
+    },
+    "reserve": "Reserve"
+  },
+  "courseLanding": {
+    "meta": {
+      "title": "Course | IRAC"
+    },
+    "enrollNow": "Enroll in Course",
+    "learnMore": "Learn More",
+    "overview": {
+      "title": "About the Course"
+    },
+    "whatYoullLearn": "What You'll Learn",
+    "careerPaths": "Career Paths",
+    "toolsRequired": "Tools Required",
+    "courseDetails": "Course Details",
+    "duration": "Duration",
+    "lessons": "Lessons",
+    "level": "Level",
+    "language": "Language",
+    "format": "Format",
+    "schedule": "Schedule",
+    "access": "Access",
+    "weeks": "weeks",
+    "hours": "hours",
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "formats": {
+      "online": "Online",
+      "offline": "In-Person",
+      "hybrid": "Hybrid"
+    },
+    "schedules": {
+      "self_paced": "Self-Paced",
+      "instructor_led": "Instructor-Led",
+      "cohort_based": "Cohort-Based"
+    },
+    "courseIncludes": "Course Includes",
+    "features": {
+      "certificate": "Certificate of Completion",
+      "resources": "Downloadable Resources",
+      "mobileAccess": "Mobile Access",
+      "community": "Community Access"
+    },
+    "prerequisites": "Prerequisites",
+    "guarantee": {
+      "title": "Quality Guarantee"
+    },
+    "curriculum": {
+      "title": "Course Curriculum",
+      "subtitle": "Complete structure and details of course modules"
+    },
+    "testimonials": {
+      "title": "Student Reviews",
+      "subtitle": "Real experiences from our students"
+    }
+  },
+  "Cart": {
+    "title": "Shopping Cart",
+    "emptyCart": "Your cart is empty",
+    "emptyCartDescription": "To start shopping, add products or courses of your choice",
+    "continueShopping": "Continue Shopping",
+    "checkout": "Checkout",
+    "items": "Items",
+    "item": "Item",
+    "quantity": "Quantity",
+    "price": "Price",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "tax": "Tax",
+    "taxRate": "Tax Rate (9%)",
+    "finalTotal": "Final Total",
+    "remove": "Remove",
+    "update": "Update",
+    "clear": "Clear Cart",
+    "addToCart": "Add to Cart",
+    "removeFromCart": "Remove from Cart",
+    "updateQuantity": "Update Quantity",
+    "cartUpdated": "Cart updated",
+    "itemAdded": "Item added to cart",
+    "itemRemoved": "Item removed from cart",
+    "confirmClear": "Are you sure you want to clear the cart?",
+    "clearConfirmation": "This action cannot be undone",
+    "yes": "Yes",
+    "no": "No",
+    "currency": "IRR",
+    "freeShipping": "Free Shipping",
+    "shippingCost": "Shipping Cost",
+    "estimatedShipping": "Estimated Shipping",
+    "viewCart": "View Cart",
+    "cartSummary": "Cart Summary"
+  },
+  "Coupon": {
+    "title": "Coupon Code",
+    "enterCode": "Enter your coupon code",
+    "placeholder": "Coupon Code",
+    "apply": "Apply",
+    "remove": "Remove",
+    "applied": "Applied",
+    "valid": "Valid",
+    "invalid": "Invalid",
+    "success": "Coupon applied successfully",
+    "removed": "Coupon removed",
+    "alreadyApplied": "This coupon has already been applied",
+    "errors": {
+      "notFound": "Invalid coupon code",
+      "inactive": "Coupon is inactive",
+      "notYetValid": "Coupon is not yet active",
+      "expired": "Coupon has expired",
+      "insufficientAmount": "Minimum order amount not met for this coupon",
+      "usageLimitExceeded": "Coupon usage limit has been reached",
+      "userLimitExceeded": "You have already used this coupon",
+      "notFirstTime": "This coupon is only valid for new users",
+      "userExcluded": "You are not eligible to use this coupon",
+      "notApplicable": "This coupon cannot be applied to items in your cart",
+      "validationError": "Error validating coupon",
+      "networkError": "Network connection error"
+    },
+    "types": {
+      "percentage": "Percentage Discount",
+      "fixedAmount": "Fixed Amount",
+      "firstTime": "New User",
+      "courseSpecific": "Course Specific",
+      "categorySpecific": "Category Specific"
+    },
+    "info": {
+      "discountAmount": "Discount Amount",
+      "minimumOrder": "Minimum Order",
+      "validUntil": "Valid Until",
+      "usageLimit": "Usage Limit",
+      "description": "Description"
+    },
+    "availableCoupons": "Available Coupons",
+    "noCouponsAvailable": "No coupons available at this time",
+    "viewAvailable": "View Available Codes",
+    "hideAvailable": "Hide Codes",
+    "selectCoupon": "Use This Code",
+    "copyCode": "Copy Code",
+    "codeCopied": "Code Copied"
+  },
+  "Checkout": {
+    "title": "Checkout",
+    "step1": "Review Cart",
+    "step2": "Payment Information",
+    "step3": "Order Confirmation",
+    "orderSummary": "Order Summary",
+    "billingInformation": "Billing Information",
+    "paymentMethod": "Payment Method",
+    "paymentMethods": {
+      "zarinpal": "ZarinPal Gateway",
+      "mellat": "Mellat Bank",
+      "saman": "Saman Bank",
+      "wallet": "Wallet"
+    },
+    "customerInfo": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "address": "Address",
+      "city": "City",
+      "postalCode": "Postal Code"
+    },
+    "validation": {
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email format",
+      "phoneRequired": "Phone number is required",
+      "phoneInvalid": "Invalid phone number",
+      "addressRequired": "Address is required"
+    },
+    "placeOrder": "Place Order",
+    "processing": "Processing...",
+    "orderPlaced": "Order placed successfully",
+    "redirectingToPayment": "Redirecting to payment gateway...",
+    "orderNumber": "Order Number",
+    "estimatedDelivery": "Estimated Delivery",
+    "thankYou": "Thank you for your purchase",
+    "backToStore": "Back to Store",
+    "viewOrder": "View Order",
+    "terms": "By placing this order, I agree to the terms and conditions",
+    "privacy": "Privacy Policy",
+    "termsOfService": "Terms of Service"
+  },
+  "Invoice": {
+    "title": "Invoice",
+    "invoiceNumber": "Invoice Number",
+    "invoiceDate": "Invoice Date",
+    "dueDate": "Due Date",
+    "orderNumber": "Order Number",
+    "customerInfo": "Customer Information",
+    "itemsTable": {
+      "description": "Description",
+      "quantity": "Quantity",
+      "unitPrice": "Unit Price",
+      "total": "Total"
+    },
+    "summary": {
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "tax": "Value Added Tax (9%)",
+      "total": "Total"
+    },
+    "notes": "Notes",
+    "footer": "Thank you for your business",
+    "download": "Download Invoice",
+    "print": "Print Invoice",
+    "send": "Send Invoice",
+    "sent": "Invoice sent",
+    "paidStamp": "PAID",
+    "draftStamp": "DRAFT",
+    "cancelledStamp": "CANCELLED"
+  },
+  "Payment": {
+    "title": "Payment",
+    "amount": "Amount",
+    "payNow": "Pay Now",
+    "payWith": "Pay with",
+    "paymentMethods": "Payment Methods",
+    "selectPaymentMethod": "Select Payment Method",
+    "cardNumber": "Card Number",
+    "expiryDate": "Expiry Date",
+    "cvv": "CVV Code",
+    "cardHolderName": "Card Holder Name",
+    "processing": "Processing payment...",
+    "success": "Payment Successful",
+    "failed": "Payment Failed",
+    "cancelled": "Payment Cancelled",
+    "pending": "Payment Pending",
+    "successMessage": "Your payment has been processed successfully",
+    "failedMessage": "Payment failed. Please try again",
+    "cancelledMessage": "Payment was cancelled by user",
+    "refNumber": "Reference Number",
+    "transactionId": "Transaction ID",
+    "paymentDate": "Payment Date",
+    "gateway": "Payment Gateway",
+    "receipt": "Payment Receipt",
+    "downloadReceipt": "Download Receipt",
+    "backToOrder": "Back to Order",
+    "tryAgain": "Try Again",
+    "contactSupport": "Contact Support",
+    "walletBalance": "Wallet Balance",
+    "insufficientBalance": "Insufficient Balance",
+    "chargeWallet": "Charge Wallet"
+  },
+  "finalCta": {
+    "title": "Enroll in the Course Now",
+    "subtitle": "Invest in your professional future",
+    "description": "By joining this course, acquire the skills necessary for success in your career."
+  },
+  "downloadSyllabus": "Download Syllabus",
+  "urgency": {
+    "enrollmentDeadline": "Enrollment deadline is approaching!"
+  },
+  "countdown": {
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds"
+  },
+  "securePayment": "Secure Payment",
+  "socialProof": {
+    "enrolledStudents": "students have enrolled so far"
+  },
+  "enroll": "Enroll"
 }
